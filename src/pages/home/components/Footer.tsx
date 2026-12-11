@@ -8,12 +8,12 @@ const footerLinks = {
     { label: "Fleet & Commercial", href: "/#services" },
   ],
   Coverage: [
-    { label: "Glasgow City Centre", href: "/areas/glasgow-city-centre" },
+    { label: "Edinburgh City Centre", href: "/areas/Edinburgh-city-centre" },
     { label: "Paisley", href: "/areas/paisley" },
     { label: "East Kilbride", href: "/areas/east-kilbride" },
     { label: "Cumbernauld", href: "/areas/cumbernauld" },
     { label: "Hamilton", href: "/areas/hamilton" },
-    { label: "All Glasgow Areas", href: "/areas" },
+    { label: "All Edinburgh Areas", href: "/areas" },
   ],
   Company: [
     { label: "Our Locations", href: "/locations" },
@@ -52,25 +52,25 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed max-w-xs mb-8">
-              Professional mobile tyre fitting across Glasgow and surrounding areas. We come to you — home,
+              Professional mobile tyre fitting across Edinburgh and surrounding areas. We come to you — home,
               office or roadside. Fast, reliable and fully insured.
             </p>
 
             <div className="flex flex-col gap-3">
               <a
-                href="tel:01416735064"
+                href="tel:0131 381 2432"
                 className="flex items-center gap-3 text-gray-400 text-sm hover:text-white transition-colors cursor-pointer"
               >
                 <div className="w-6 h-6 flex items-center justify-center">
                   <i className="ri-phone-line text-red-500"></i>
                 </div>
-                0141 6735064
+                0131 381 2432
               </a>
               <div className="flex items-center gap-3 text-gray-400 text-sm">
                 <div className="w-6 h-6 flex items-center justify-center">
                   <i className="ri-map-pin-2-line text-red-500"></i>
                 </div>
-                18 Station Rd, Baillieston, Glasgow G69 7UF
+                18 Station Rd, Baillieston, Edinburgh G69 7UF
               </div>
               <a
                 href="https://maps.app.goo.gl/T3aXWs4xryTegE15A"
@@ -114,7 +114,7 @@ export default function Footer() {
         <div className="flex flex-col items-center gap-4 pt-8">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 w-full">
             <p className="text-gray-500 text-xs">
-              &copy; {new Date().getFullYear()} Slick Mobile Tyres. All rights reserved.
+              &copy; {new Date().getFullYear()} Express Fit Mobile Tyres. All rights reserved.
             </p>
             <div className="flex items-center gap-5">
               <a

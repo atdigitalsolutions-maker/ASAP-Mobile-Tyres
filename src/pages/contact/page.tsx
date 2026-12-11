@@ -1,13 +1,13 @@
 import { Link } from "react-router-dom";
 
-const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.slickmobiletyres.co.uk";
+const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk";
 
 const location = {
-  name: "Glasgow Depot",
+  name: "Edinburgh Depot",
   address: "18 Station Rd, Baillieston",
-  city: "Glasgow",
+  city: "Edinburgh",
   postcode: "G69 7UF",
-  phone: "0141 6735064",
+  phone: "0131 381 2432",
   mapEmbed:
     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2239.8770761008627!2d-4.1090357236173025!3d55.847447773119384!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x488841f91f1a10f9%3A0x5a8ab73cabc54922!2sSlick%20Mobile%20Tyres!5e0!3m2!1sen!2suk!4v1788333739415!5m2!1sen!2suk",
   mapUrl: "https://maps.app.goo.gl/T3aXWs4xryTegE15A",
@@ -17,8 +17,8 @@ const contactCards = [
   {
     icon: "ri-phone-line",
     title: "Call Us",
-    lines: ["0141 6735064"],
-    action: "tel:01416735064",
+    lines: ["0131 381 2432"],
+    action: "tel:0131 381 2432",
     actionText: "Call Now",
   },
   {
@@ -36,7 +36,7 @@ const schema = {
     {
       "@type": "AutoRepair",
       "@id": `${SITE_URL}/#localbusiness`,
-      name: `Slick Mobile Tyres`,
+      name: `Express Fit Mobile Tyres`,
       address: {
         "@type": "PostalAddress",
         streetAddress: location.address,
@@ -68,7 +68,7 @@ const schema = {
       areaServed: [
         {
           "@type": "City",
-          name: "Glasgow",
+          name: "Edinburgh",
         },
         {
           "@type": "City",
@@ -226,10 +226,10 @@ export default function ContactPage() {
               Our Depot
             </span>
             <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">
-              Visit Us in Glasgow
+              Visit Us in Edinburgh
             </h2>
             <p className="text-gray-500 text-sm md:text-base max-w-lg mx-auto">
-              Our fully equipped depot in Baillieston, Glasgow. Call ahead or just drop by.
+              Our fully equipped depot in Baillieston, Edinburgh. Call ahead or just drop by.
             </p>
           </div>
 
@@ -319,7 +319,7 @@ export default function ContactPage() {
           </a>
 
           <p className="text-gray-400 text-xs mt-4">
-            It only takes a minute and helps support a local Glasgow business.
+            It only takes a minute and helps support a local Edinburgh business.
           </p>
         </div>
       </section>
@@ -339,11 +339,11 @@ export default function ContactPage() {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
-              href="tel:01416735064"
+              href="tel:0131 381 2432"
               className="inline-flex items-center gap-2 bg-white hover:bg-gray-100 text-red-600 text-sm font-semibold px-7 py-3.5 rounded-full transition-colors cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>
-              0141 6735064
+              0131 381 2432
             </a>
           </div>
         </div>

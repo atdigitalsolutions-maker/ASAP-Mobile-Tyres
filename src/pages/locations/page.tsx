@@ -1,25 +1,25 @@
 import { Link } from "react-router-dom";
 
 const location = {
-  id: "glasgow-station-road",
-  name: "Slick Mobile Tyres — Glasgow",
+  id: "Edinburgh-station-road",
+  name: "Express Fit Mobile Tyres — Edinburgh",
   address: "18 Station Rd, Baillieston",
-  city: "Glasgow",
+  city: "Edinburgh",
   postcode: "G69 7UF",
-  phone: "0141 6735064",
+  phone: "0131 381 2432",
   mapUrl: "https://maps.app.goo.gl/T3aXWs4xryTegE15A",
   mapEmbed:
     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2239.8770761008627!2d-4.1090357236173025!3d55.847447773119384!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x488841f91f1a10f9%3A0x5a8ab73cabc54922!2sSlick%20Mobile%20Tyres!5e0!3m2!1sen!2suk!4v1788333739415!5m2!1sen!2suk",
   image:
-    "https://readdy.ai/api/search-image?query=Commercial%20tyre%20fitting%20depot%20premises%20on%20Station%20Road%20Baillieston%20East%20Glasgow%2C%20single%20storey%20garage%20workshop%20with%20signage%20and%20parked%20van%2C%20urban%20street%20scene%2C%20daytime%2C%20clean%20professional%20real%20estate%20photography%20style%2C%20warm%20natural%20lighting%2C%20muted%20earth%20tones%2C%20suburban%20Glasgow%20neighbourhood&width=640&height=400&seq=locrupert&orientation=landscape&nocache=true",
+    "https://readdy.ai/api/search-image?query=Commercial%20tyre%20fitting%20depot%20premises%20on%20Station%20Road%20Baillieston%20East%20Edinburgh%2C%20single%20storey%20garage%20workshop%20with%20signage%20and%20parked%20van%2C%20urban%20street%20scene%2C%20daytime%2C%20clean%20professional%20real%20estate%20photography%20style%2C%20warm%20natural%20lighting%2C%20muted%20earth%20tones%2C%20suburban%20Edinburgh%20neighbourhood&width=640&height=400&seq=locrupert&orientation=landscape&nocache=true",
   hours: [
     { day: "Open 24 Hours", time: "7 Days a Week" },
   ],
   description:
-    "Our Glasgow depot on Station Road in Baillieston, just off the M8 motorway. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available with easy access from across the city centre.",
+    "Our Edinburgh depot on Station Road in Baillieston, just off the M8 motorway. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available with easy access from across the city centre.",
 };
 
-const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.slickmobiletyres.co.uk";
+const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk";
 
 const schema = {
   "@context": "https://schema.org",
@@ -58,7 +58,7 @@ const schema = {
       ],
       priceRange: "££",
       areaServed: [
-        { "@type": "City", name: "Glasgow" },
+        { "@type": "City", name: "Edinburgh" },
         { "@type": "City", name: "Paisley" },
         { "@type": "City", name: "East Kilbride" },
         { "@type": "City", name: "Cumbernauld" },
@@ -130,8 +130,8 @@ export default function LocationsPage() {
       <section className="relative w-full bg-gray-950 pt-32 pb-20 md:pt-40 md:pb-28">
         <div className="absolute inset-0 opacity-20">
           <img
-            src="https://readdy.ai/api/search-image?query=Aerial%20view%20of%20Glasgow%20city%20centre%20Scotland%20at%20golden%20hour%2C%20urban%20landscape%20with%20historic%20and%20modern%20buildings%2C%20river%20Clyde%2C%20warm%20amber%20lighting%2C%20cinematic%20photography%20style%2C%20muted%20earth%20tones&width=1000&height=429&seq=lochero&orientation=landscape"
-            alt="Glasgow aerial view"
+            src="https://readdy.ai/api/search-image?query=Aerial%20view%20of%20Edinburgh%20city%20centre%20Scotland%20at%20golden%20hour%2C%20urban%20landscape%20with%20historic%20and%20modern%20buildings%2C%20river%20Clyde%2C%20warm%20amber%20lighting%2C%20cinematic%20photography%20style%2C%20muted%20earth%20tones&width=1000&height=429&seq=lochero&orientation=landscape"
+            alt="Edinburgh aerial view"
             className="w-full h-full object-cover"
           />
         </div>
@@ -145,11 +145,11 @@ export default function LocationsPage() {
             <span className="text-white">Locations</span>
           </nav>
           <h1 className="text-3xl md:text-5xl font-bold text-white mb-4 max-w-2xl">
-            Our Glasgow Depot
+            Our Edinburgh Depot
           </h1>
           <p className="text-gray-400 text-sm md:text-base max-w-xl leading-relaxed">
-            Our fully equipped tyre fitting centre in Baillieston, Glasgow serving the city and surrounding areas.
-            Visit us in person or book mobile fitting — we come to you anywhere in Glasgow.
+            Our fully equipped tyre fitting centre in Baillieston, Edinburgh serving the city and surrounding areas.
+            Visit us in person or book mobile fitting — we come to you anywhere in Edinburgh.
           </p>
         </div>
       </section>
@@ -278,17 +278,17 @@ export default function LocationsPage() {
               Mobile Fitting Coverage
             </h2>
             <p className="text-gray-400 text-sm md:text-base max-w-xl mx-auto">
-              Can&apos;t make it to the depot? Our mobile vans cover all of Glasgow and
+              Can&apos;t make it to the depot? Our mobile vans cover all of Edinburgh and
               surrounding areas — home, office or roadside.
             </p>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
             {[
-              "Glasgow City",
+              "Edinburgh City",
               "East End",
               "West End",
               "South Side",
-              "North Glasgow",
+              "North Edinburgh",
               "Paisley",
               "East Kilbride",
               "Cumbernauld",
@@ -308,7 +308,7 @@ export default function LocationsPage() {
           </div>
           <div className="text-center mt-10">
             <a
-              href="tel:01416735064"
+              href="tel:0131 381 2432"
               className="inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white text-sm font-semibold px-7 py-3 rounded-full transition-colors cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>

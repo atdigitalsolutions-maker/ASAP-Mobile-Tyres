@@ -1,3 +1,4 @@
+import LocationMicrosite from "../pages/LocationMicrosite";
 import type { RouteObject } from "react-router-dom";
 import { lazy } from "react";
 
@@ -15,6 +16,7 @@ const routes: RouteObject[] = [
     path: "/",
     element: <Home />,
   },
+  { path: "/:slug", element: <LocationMicrosite /> },
   {
     path: "/articles",
     element: <ArticlesPage />,

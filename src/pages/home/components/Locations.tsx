@@ -1,14 +1,14 @@
 import { Link } from "react-router-dom";
 
 const location = {
-  name: "Slick Mobile Tyres — Glasgow",
+  name: "Express Fit Mobile Tyres — Edinburgh",
   address: "18 Station Rd, Baillieston",
-  city: "Glasgow",
+  city: "Edinburgh",
   postcode: "G69 7UF",
-  phone: "0141 6735064",
+  phone: "0131 381 2432",
   mapUrl: "https://maps.app.goo.gl/T3aXWs4xryTegE15A",
   image:
-    "https://readdy.ai/api/search-image?query=Commercial%20tyre%20fitting%20depot%20premises%20on%20Station%20Road%20Baillieston%20East%20Glasgow%2C%20single%20storey%20garage%20workshop%20with%20signage%20and%20parked%20van%2C%20urban%20street%20scene%2C%20daytime%2C%20clean%20professional%20real%20estate%20photography%20style%2C%20warm%20natural%20lighting%2C%20muted%20earth%20tones%2C%20suburban%20Glasgow%20neighbourhood&width=600&height=400&seq=locruperthome&orientation=landscape&nocache=true",
+    "https://readdy.ai/api/search-image?query=Commercial%20tyre%20fitting%20depot%20premises%20on%20Station%20Road%20Baillieston%20East%20Edinburgh%2C%20single%20storey%20garage%20workshop%20with%20signage%20and%20parked%20van%2C%20urban%20street%20scene%2C%20daytime%2C%20clean%20professional%20real%20estate%20photography%20style%2C%20warm%20natural%20lighting%2C%20muted%20earth%20tones%2C%20suburban%20Edinburgh%20neighbourhood&width=600&height=400&seq=locruperthome&orientation=landscape&nocache=true",
 };
 
 export default function Locations() {
@@ -21,10 +21,10 @@ export default function Locations() {
             Find Us
           </span>
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            Our Glasgow Location
+            Our Edinburgh Location
           </h2>
           <p className="text-gray-500 text-sm md:text-base max-w-xl mx-auto leading-relaxed">
-            Our fully equipped depot in Baillieston, Glasgow serving the city and surrounding areas. Visit us or
+            Our fully equipped depot in Baillieston, Edinburgh serving the city and surrounding areas. Visit us or
             we&apos;ll come to you — home, office or roadside.
           </p>
         </div>

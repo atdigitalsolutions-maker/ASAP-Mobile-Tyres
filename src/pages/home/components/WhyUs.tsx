@@ -43,7 +43,7 @@ export default function WhyUs() {
               <span className="text-red-500">Effortless.</span>
             </h2>
             <p className="text-gray-500 text-base leading-relaxed max-w-md">
-              Slick Mobile Tyres was founded with one mission — to take the hassle out of
+              Express Fit Mobile Tyres was founded with one mission — to take the hassle out of
               getting new tyres. No queuing, no waiting rooms, no wasted journeys.
               Just professional fitting at a time and place that suits you.
             </p>

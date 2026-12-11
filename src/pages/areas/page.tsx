@@ -2,7 +2,7 @@ import { useState, useMemo } from "react";
 import { Link } from "react-router-dom";
 import { areas } from "@/mocks/areas";
 
-const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.slickmobiletyres.co.uk";
+const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk";
 
 export default function AreasPage() {
   const [query, setQuery] = useState("");
@@ -27,13 +27,13 @@ export default function AreasPage() {
           "@graph": [
             {
               "@type": "CollectionPage",
-              "name": "Mobile Tyre Fitting Coverage Areas | Slick Mobile Tyres",
-              "description": "Discover all areas covered by Slick Mobile Tyres across Glasgow and Central Scotland. Mobile tyre fitting at your home, office or roadside across 12 locations.",
-              "url": `${import.meta.env.VITE_SITE_URL ?? "https://www.slickmobiletyres.co.uk"}/areas`,
+              "name": "Mobile Tyre Fitting Coverage Areas | Express Fit Mobile Tyres",
+              "description": "Discover all areas covered by Express Fit Mobile Tyres across Edinburgh and Central Scotland. Mobile tyre fitting at your home, office or roadside across 12 locations.",
+              "url": `${import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk"}/areas`,
               "publisher": {
                 "@type": "Organization",
-                "name": "Slick Mobile Tyres",
-                "url": import.meta.env.VITE_SITE_URL ?? "https://www.slickmobiletyres.co.uk"
+                "name": "Express Fit Mobile Tyres",
+                "url": import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk"
               }
             },
             {
@@ -43,13 +43,13 @@ export default function AreasPage() {
                   "@type": "ListItem",
                   "position": 1,
                   "name": "Home",
-                  "item": `${import.meta.env.VITE_SITE_URL ?? "https://www.slickmobiletyres.co.uk"}/`
+                  "item": `${import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk"}/`
                 },
                 {
                   "@type": "ListItem",
                   "position": 2,
                   "name": "Coverage Areas",
-                  "item": `${import.meta.env.VITE_SITE_URL ?? "https://www.slickmobiletyres.co.uk"}/areas`
+                  "item": `${import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk"}/areas`
                 }
               ]
             }
@@ -61,8 +61,8 @@ export default function AreasPage() {
       <section className="relative w-full bg-gray-950 pt-32 pb-16 md:pt-40 md:pb-24">
         <div className="absolute inset-0 opacity-15">
           <img
-            src="https://readdy.ai/api/search-image?query=Aerial%20view%20of%20Glasgow%20and%20surrounding%20areas%20Scotland%2C%20motorway%20network%20connecting%20suburbs%20and%20towns%2C%20green%20landscape%20with%20urban%20sprawl%2C%20daytime%20aerial%20photography%2C%20muted%20earth%20tones%2C%20clean%20professional%20style%2C%20Scottish%20central%20belt%20geography%2C%20natural%20lighting%2C%20city%20and%20countryside%20blend&width=1000&height=357&seq=areashero&orientation=landscape"
-            alt="Glasgow coverage area map aerial view"
+            src="https://readdy.ai/api/search-image?query=Aerial%20view%20of%20Edinburgh%20and%20surrounding%20areas%20Scotland%2C%20motorway%20network%20connecting%20suburbs%20and%20towns%2C%20green%20landscape%20with%20urban%20sprawl%2C%20daytime%20aerial%20photography%2C%20muted%20earth%20tones%2C%20clean%20professional%20style%2C%20Scottish%20central%20belt%20geography%2C%20natural%20lighting%2C%20city%20and%20countryside%20blend&width=1000&height=357&seq=areashero&orientation=landscape"
+            alt="Edinburgh coverage area map aerial view"
             className="w-full h-full object-cover"
           />
         </div>
@@ -79,7 +79,7 @@ export default function AreasPage() {
             Areas We Cover
           </h1>
           <p className="text-gray-400 text-sm md:text-base max-w-xl leading-relaxed mb-8">
-            From our Glasgow depot in Baillieston, our mobile fitting vans cover the entire Greater Glasgow
+            From our Edinburgh depot in Baillieston, our mobile fitting vans cover the entire Greater Edinburgh
             area and beyond. Every area gets dedicated local service.
           </p>
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 max-w-md">
@@ -172,15 +172,15 @@ export default function AreasPage() {
             Do not See Your Area?
           </h2>
           <p className="text-gray-400 text-sm md:text-base max-w-lg mx-auto mb-8">
-            We cover a much wider area than listed above. If you are in or around Glasgow,
+            We cover a much wider area than listed above. If you are in or around Edinburgh,
             chances are we can reach you. Give us a call to confirm.
           </p>
           <a
-            href="tel:01416735064"
+            href="tel:0131 381 2432"
             className="inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white text-sm font-semibold px-7 py-3.5 rounded-full transition-colors cursor-pointer whitespace-nowrap"
           >
             <i className="ri-phone-line"></i>
-            Call 0141 6735064
+            Call 0131 381 2432
           </a>
         </div>
       </section>

@@ -2,7 +2,7 @@ const services = [
   {
     title: "Emergency Roadside Fitting",
     description:
-      "Broken down or suffered a blowout? Our rapid-response team reaches you fast — wherever you are across Glasgow and Central Scotland.",
+      "Broken down or suffered a blowout? Our rapid-response team reaches you fast — wherever you are across Edinburgh and Central Scotland.",
     icon: "ri-roadster-line",
     features: ["Available 7 days a week", "Rapid response dispatch", "All major roads covered"],
   },
@@ -56,11 +56,11 @@ export default function Services() {
             <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight">
               Mobile Tyre Services
               <br />
-              <span className="text-red-500">Across Glasgow &amp; Central Scotland</span>
+              <span className="text-red-500">Across Edinburgh &amp; Central Scotland</span>
             </h2>
           </div>
           <p className="text-gray-500 text-base max-w-sm leading-relaxed md:text-right">
-            From emergency call-outs to planned replacements, we cover every tyre need across Greater Glasgow.
+            From emergency call-outs to planned replacements, we cover every tyre need across Greater Edinburgh.
           </p>
         </div>
 

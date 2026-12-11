@@ -8,7 +8,7 @@ export default function AreaPage() {
 
   if (!area) return <NotFound />;
 
-  const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.slickmobiletyres.co.uk";
+  const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk";
 
   const schema = {
     "@context": "https://schema.org",
@@ -22,7 +22,7 @@ export default function AreaPage() {
       {
         "@type": "AutoRepair",
         "@id": `${SITE_URL}/#localbusiness`,
-        "name": `Slick Mobile Tyres — ${area.name}`,
+        "name": `Express Fit Mobile Tyres — ${area.name}`,
         "description": area.description,
         "telephone": area.phone,
         "hasMap": "https://www.google.com/maps/place/?q=place_id:0x488841f91f1a10f9:0x5a8ab73cabc54922",
@@ -38,7 +38,7 @@ export default function AreaPage() {
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "18 Station Rd, Baillieston",
-          "addressLocality": "Glasgow",
+          "addressLocality": "Edinburgh",
           "postalCode": "G69 7UF",
           "addressCountry": "GB",
         },
@@ -337,12 +337,12 @@ export default function AreaPage() {
               {/* Depot */}
               <div className="rounded-xl border border-gray-100 bg-gray-50 p-6">
                 <h3 className="text-base font-bold text-gray-900 mb-3">
-                  Our Glasgow Depot
+                  Our Edinburgh Depot
                 </h3>
                 <div className="flex flex-col gap-3">
                   <div className="flex items-start gap-2 text-sm text-gray-600">
                     <i className="ri-map-pin-line text-red-500 mt-0.5"></i>
-                    <span>18 Station Rd, Baillieston, Glasgow G69 7UF</span>
+                    <span>18 Station Rd, Baillieston, Edinburgh G69 7UF</span>
                   </div>
                 </div>
               </div>

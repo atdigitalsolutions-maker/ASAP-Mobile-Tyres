@@ -1,6 +1,6 @@
 import type { Article } from "@/mocks/articles";
 
-const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.slickmobiletyres.co.uk";
+const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk";
 
 interface Props {
   article: Article;
@@ -17,12 +17,12 @@ export default function ArticleSeoJsonLd({ article }: Props) {
     "dateModified": article.publishedAt,
     "author": {
       "@type": "Organization",
-      "name": "Slick Mobile Tyres",
+      "name": "Express Fit Mobile Tyres",
       "url": SITE_URL
     },
     "publisher": {
       "@type": "Organization",
-      "name": "Slick Mobile Tyres",
+      "name": "Express Fit Mobile Tyres",
       "url": SITE_URL
     },
     "mainEntityOfPage": {

@@ -1,18 +1,18 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
-const SITE_URL = (import.meta.env.VITE_SITE_URL ?? "https://www.slickmobiletyres.co.uk").replace(
+const SITE_URL = (import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk").replace(
   /\/+$/,
   ""
 );
 
 const HOME = {
   title:
-    "Slick Mobile Tyres Glasgow | Mobile Tyre Fitting & 24/7 Emergency Service",
+    "Express Fit Mobile Tyres Edinburgh | Mobile Tyre Fitting & 24/7 Emergency Service",
   description:
-    "Slick Mobile Tyres provides professional mobile tyre fitting across Glasgow, Paisley, East Kilbride, Cumbernauld and Central Scotland. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 0141 6735064.",
+    "Express Fit Mobile Tyres provides professional mobile tyre fitting across Edinburgh, Paisley, East Kilbride, Cumbernauld and Central Scotland. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 0131 381 2432.",
   keywords:
-    "mobile tyre fitting Glasgow, Glasgow mobile tyres, tyre fitting at home Glasgow, emergency tyre fitting Glasgow, 24 hour tyre fitting Glasgow, mobile tyre fitting Scotland, puncture repair Glasgow, mobile tyre fitting Paisley, mobile tyre fitting East Kilbride",
+    "mobile tyre fitting Edinburgh, Edinburgh mobile tyres, tyre fitting at home Edinburgh, emergency tyre fitting Edinburgh, 24 hour tyre fitting Edinburgh, mobile tyre fitting Scotland, puncture repair Edinburgh, mobile tyre fitting Paisley, mobile tyre fitting East Kilbride",
 };
 
 interface SeoData {
@@ -33,9 +33,9 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
 
   if (path === "/articles") {
     return {
-      title: "Mobile Tyre Fitting Articles & Guides | Slick Mobile Tyres",
+      title: "Mobile Tyre Fitting Articles & Guides | Express Fit Mobile Tyres",
       description:
-        "Expert guides, tips, and local tyre fitting information from Slick Mobile Tyres. 60+ articles covering mobile tyre fitting across the UK.",
+        "Expert guides, tips, and local tyre fitting information from Express Fit Mobile Tyres. 60+ articles covering mobile tyre fitting across the UK.",
       keywords:
         "mobile tyre fitting articles, tyre guides, tyre tips UK, tyre safety, mobile tyre fitting advice",
       canonical: `${SITE_URL}/articles`,
@@ -49,7 +49,7 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
     const article = articles.find((a) => a.slug === articleMatch[1]);
     if (article) {
       return {
-        title: `${article.title} | Slick Mobile Tyres`,
+        title: `${article.title} | Express Fit Mobile Tyres`,
         description: article.metaDescription,
         keywords: article.keywords.join(", "),
         canonical: `${SITE_URL}/articles/${article.slug}`,
@@ -61,11 +61,11 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
 
   if (path === "/areas") {
     return {
-      title: "Mobile Tyre Fitting Coverage Areas | Slick Mobile Tyres",
+      title: "Mobile Tyre Fitting Coverage Areas | Express Fit Mobile Tyres",
       description:
-        "Discover all areas covered by Slick Mobile Tyres across Glasgow and Central Scotland. Mobile tyre fitting at your home, office or roadside across 12 locations.",
+        "Discover all areas covered by Express Fit Mobile Tyres across Edinburgh and Central Scotland. Mobile tyre fitting at your home, office or roadside across 12 locations.",
       keywords:
-        "mobile tyre fitting areas, Glasgow tyre coverage, mobile tyre fitting Central Scotland, tyre fitting Paisley, tyre fitting East Kilbride",
+        "mobile tyre fitting areas, Edinburgh tyre coverage, mobile tyre fitting Central Scotland, tyre fitting Paisley, tyre fitting East Kilbride",
       canonical: `${SITE_URL}/areas`,
       ogType: "website",
     };
@@ -89,11 +89,11 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
 
   if (path === "/locations") {
     return {
-      title: "Our Glasgow Depot | Slick Mobile Tyres",
+      title: "Our Edinburgh Depot | Express Fit Mobile Tyres",
       description:
-        "Visit Slick Mobile Tyres at our Glasgow depot on 18 Station Rd, Baillieston, Glasgow G69 7UF. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
+        "Visit Express Fit Mobile Tyres at our Edinburgh depot on 18 Station Rd, Baillieston, Edinburgh G69 7UF. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
       keywords:
-        "tyre fitting Glasgow depot, tyre shop Glasgow, Slick Mobile Tyres location, Glasgow tyre centre",
+        "tyre fitting Edinburgh depot, tyre shop Edinburgh, Express Fit Mobile Tyres location, Edinburgh tyre centre",
       canonical: `${SITE_URL}/locations`,
       ogType: "website",
     };
@@ -101,11 +101,11 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
 
   if (path === "/contact") {
     return {
-      title: "Contact Slick Mobile Tyres | Glasgow Mobile Tyre Fitting",
+      title: "Contact Express Fit Mobile Tyres | Edinburgh Mobile Tyre Fitting",
       description:
-        "Contact Slick Mobile Tyres for mobile tyre fitting in Glasgow. Call 0141 6735064 for quotes, bookings and 24/7 emergency service across Central Scotland.",
+        "Contact Express Fit Mobile Tyres for mobile tyre fitting in Edinburgh. Call 0131 381 2432 for quotes, bookings and 24/7 emergency service across Central Scotland.",
       keywords:
-        "contact Slick Mobile Tyres, mobile tyre fitting Glasgow contact, tyre fitting quote Glasgow",
+        "contact Express Fit Mobile Tyres, mobile tyre fitting Edinburgh contact, tyre fitting quote Edinburgh",
       canonical: `${SITE_URL}/contact`,
       ogType: "website",
     };

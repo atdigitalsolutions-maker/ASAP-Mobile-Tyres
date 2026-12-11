@@ -47,7 +47,7 @@ export default function ArticlesPage() {
             Tyre Tips, Guides &amp;<br className="hidden md:block" /> Local Fitting Advice
           </h1>
           <p className="text-gray-400 text-base md:text-lg max-w-2xl mx-auto">
-            Expert advice on mobile tyre fitting across Glasgow and Central Scotland, tyre safety, brand comparisons, and everything you need to keep your vehicle road-ready.
+            Expert advice on mobile tyre fitting across Edinburgh and Central Scotland, tyre safety, brand comparisons, and everything you need to keep your vehicle road-ready.
           </p>
         </div>
       </section>
@@ -125,7 +125,7 @@ export default function ArticlesPage() {
       <section className="w-full bg-red-600 py-12">
         <div className="max-w-7xl mx-auto px-6 md:px-10 text-center">
           <h2 className="text-2xl md:text-3xl font-black text-white mb-3">Need a Tyre Fitted Today?</h2>
-          <p className="text-red-100 text-sm mb-6">We come to your home, office or roadside — anywhere in Glasgow and Central Scotland. Same-day service available.</p>
+          <p className="text-red-100 text-sm mb-6">We come to your home, office or roadside — anywhere in Edinburgh and Central Scotland. Same-day service available.</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link
               to="/#contact"
@@ -134,11 +134,11 @@ export default function ArticlesPage() {
               Book a Fitting
             </Link>
             <a
-              href="tel:01416735064"
+              href="tel:0131 381 2432"
               className="border-2 border-white text-white font-bold text-sm px-6 py-3 rounded-full hover:bg-red-700 transition-colors whitespace-nowrap cursor-pointer flex items-center justify-center gap-2"
             >
               <i className="ri-phone-line"></i>
-              0141 6735064
+              0131 381 2432
             </a>
           </div>
         </div>

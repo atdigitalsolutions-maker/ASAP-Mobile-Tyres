@@ -20,7 +20,7 @@ export default function Hero() {
         <div className="max-w-2xl">
           <h1 className="leading-tight mb-6 tracking-tight">
             <span className="block text-6xl md:text-8xl font-extrabold text-white mb-2">
-              Slick Mobile Tyres
+              Express Fit Mobile Tyres
             </span>
             <span className="block text-4xl md:text-6xl font-bold text-white">
               Fitted at Your Door
@@ -28,17 +28,17 @@ export default function Hero() {
           </h1>
 
           <p className="text-white/75 text-lg md:text-xl font-light mb-10 leading-relaxed max-w-lg">
-            Professional mobile tyre fitting across Glasgow and Central Scotland — wherever you are. No waiting, no
+            Professional mobile tyre fitting across Edinburgh and Central Scotland — wherever you are. No waiting, no
             garage visit needed. We come to your home, office or roadside.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4">
             <a
-              href="tel:01416735064"
+              href="tel:0131 381 2432"
               className="flex items-center justify-center gap-2 bg-red-600 hover:bg-red-700 transition-colors text-white font-semibold text-base px-8 py-4 rounded-full cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>
-              Call 0141 6735064
+              Call 0131 381 2432
             </a>
             <button
               onClick={scrollToServices}

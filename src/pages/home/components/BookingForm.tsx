@@ -20,8 +20,8 @@ export default function BookingForm() {
             {/* Contact details */}
             <div className="flex flex-col gap-5">
               {[
-                { icon: "ri-phone-line", label: "Phone", value: "0141 6735064" },
-                { icon: "ri-map-pin-2-line", label: "Depot", value: "18 Station Rd, Baillieston, Glasgow G69 7UF" },
+                { icon: "ri-phone-line", label: "Phone", value: "0131 381 2432" },
+                { icon: "ri-map-pin-2-line", label: "Depot", value: "18 Station Rd, Baillieston, Edinburgh G69 7UF" },
                 { icon: "ri-time-line", label: "Hours", value: "Open 24 / 7" },
               ].map((item) => (
                 <div key={item.label} className="flex items-center gap-4">
@@ -48,11 +48,11 @@ export default function BookingForm() {
             </p>
 
             <a
-              href="tel:01416735064"
+              href="tel:0131 381 2432"
               className="inline-flex items-center justify-center gap-2 bg-red-600 hover:bg-red-700 transition-colors text-white font-semibold text-sm px-8 py-4 rounded-full cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>
-              0141 6735064
+              0131 381 2432
             </a>
 
             <p className="text-xs text-gray-400 mt-6">

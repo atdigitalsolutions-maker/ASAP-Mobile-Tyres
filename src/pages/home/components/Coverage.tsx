@@ -1,9 +1,9 @@
 const areas = [
-  "Glasgow City Centre",
-  "Glasgow East End",
-  "Glasgow West End",
-  "Glasgow South Side",
-  "North Glasgow",
+  "Edinburgh City Centre",
+  "Edinburgh East End",
+  "Edinburgh West End",
+  "Edinburgh South Side",
+  "North Edinburgh",
   "Paisley",
   "East Kilbride",
   "Cumbernauld",
@@ -44,18 +44,18 @@ export default function Coverage() {
             <h2 className="text-5xl md:text-6xl font-extrabold text-white leading-tight mb-6">
               We Cover
               <br />
-              <span className="text-red-400">Glasgow &amp; Central Scotland.</span>
+              <span className="text-red-400">Edinburgh &amp; Central Scotland.</span>
             </h2>
             <p className="text-white/60 text-base leading-relaxed mb-10 max-w-md">
-              With our Glasgow depot and mobile units across the Central Belt, we serve Greater Glasgow
+              With our Edinburgh depot and mobile units across the Central Belt, we serve Greater Edinburgh
               and surrounding towns. Call us to confirm availability and get an instant quote.
             </p>
             <a
-              href="tel:01416735064"
+              href="tel:0131 381 2432"
               className="inline-flex items-center gap-3 bg-red-600 hover:bg-red-700 transition-colors text-white font-semibold px-8 py-4 rounded-full cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>
-              Call 0141 6735064
+              Call 0131 381 2432
             </a>
           </div>
 
