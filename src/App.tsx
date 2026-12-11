@@ -1,3 +1,4 @@
+import LocationDirectory from './components/LocationDirectory';
 import { BrowserRouter } from "react-router-dom";
 import { Suspense } from "react";
 import { AppRoutes } from "./router";
@@ -14,6 +15,7 @@ function App() {
         <Suspense fallback={<PageFallback />}>
           <AppRoutes />
         </Suspense>
+          <LocationDirectory />
       </BrowserRouter>
     </I18nextProvider>
   );
