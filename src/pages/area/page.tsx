@@ -22,7 +22,7 @@ export default function AreaPage() {
       {
         "@type": "AutoRepair",
         "@id": `${SITE_URL}/#localbusiness`,
-        "name": `Express Fit Mobile Tyres — ${area.name}`,
+        "name": `Express Fit Mobile Tyres â€” ${area.name}`,
         "description": area.description,
         "telephone": area.phone,
         "hasMap": "https://www.google.com/maps/place/?q=place_id:0x488841f91f1a10f9:0x5a8ab73cabc54922",
@@ -37,16 +37,16 @@ export default function AreaPage() {
         ],
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "18 Station Rd, Baillieston",
+          "streetAddress": "Edinburgh & The Lothians",
           "addressLocality": "Edinburgh",
-          "postalCode": "G69 7UF",
+          "postalCode": "",
           "addressCountry": "GB",
         },
         "areaServed": {
           "@type": "City",
           "name": area.name,
         },
-        "priceRange": "££",
+        "priceRange": "Â£Â£",
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
           "name": `Mobile Tyre Services in ${area.name}`,
@@ -78,7 +78,7 @@ export default function AreaPage() {
             "@type": "Review",
             "author": { "@type": "Person", "name": "Nicola Fraser" },
             "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-            "reviewBody": "Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on — nearly £60 cheaper than Kwik Fit.",
+            "reviewBody": "Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on â€” nearly Â£60 cheaper than Kwik Fit.",
             "datePublished": "2026-07-09"
           },
           {
@@ -260,7 +260,7 @@ export default function AreaPage() {
 
               {/* FAQs */}
               <h3 className="text-xl font-bold text-gray-900 mb-5">
-                Frequently Asked Questions — {area.name}
+                Frequently Asked Questions â€” {area.name}
               </h3>
               <div className="flex flex-col gap-4">
                 {area.faqs.map((faq, i) => (
@@ -342,7 +342,7 @@ export default function AreaPage() {
                 <div className="flex flex-col gap-3">
                   <div className="flex items-start gap-2 text-sm text-gray-600">
                     <i className="ri-map-pin-line text-red-500 mt-0.5"></i>
-                    <span>18 Station Rd, Baillieston, Edinburgh G69 7UF</span>
+                    <span>24/7 Mobile Service – Edinburgh & The Lothians</span>
                   </div>
                 </div>
               </div>

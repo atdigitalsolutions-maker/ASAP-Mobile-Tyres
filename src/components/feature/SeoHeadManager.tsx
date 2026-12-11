@@ -91,7 +91,7 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
     return {
       title: "Our Edinburgh Depot | Express Fit Mobile Tyres",
       description:
-        "Visit Express Fit Mobile Tyres at our Edinburgh depot on 18 Station Rd, Baillieston, Edinburgh G69 7UF. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
+        "Visit Express Fit Mobile Tyres at our Edinburgh depot on 24/7 Mobile Service – Edinburgh & The Lothians. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
       keywords:
         "tyre fitting Edinburgh depot, tyre shop Edinburgh, Express Fit Mobile Tyres location, Edinburgh tyre centre",
       canonical: `${SITE_URL}/locations`,

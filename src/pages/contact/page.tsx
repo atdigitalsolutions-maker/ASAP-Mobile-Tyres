@@ -4,9 +4,9 @@ const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobilet
 
 const location = {
   name: "Edinburgh Depot",
-  address: "18 Station Rd, Baillieston",
+  address: "Edinburgh & The Lothians",
   city: "Edinburgh",
-  postcode: "G69 7UF",
+  postcode: "",
   phone: "0131 381 2432",
   mapEmbed:
     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2239.8770761008627!2d-4.1090357236173025!3d55.847447773119384!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x488841f91f1a10f9%3A0x5a8ab73cabc54922!2sSlick%20Mobile%20Tyres!5e0!3m2!1sen!2suk!4v1788333739415!5m2!1sen!2suk",
@@ -64,7 +64,7 @@ const schema = {
           closes: "23:59",
         },
       ],
-      priceRange: "££",
+      priceRange: "Â£Â£",
       areaServed: [
         {
           "@type": "City",
@@ -118,7 +118,7 @@ const schema = {
           "@type": "Review",
           author: { "@type": "Person", "name": "Nicola Fraser" },
           reviewRating: { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-          reviewBody: "Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on — nearly £60 cheaper than Kwik Fit.",
+          reviewBody: "Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on â€” nearly Â£60 cheaper than Kwik Fit.",
           datePublished: "2026-07-09",
         },
         {
@@ -180,7 +180,7 @@ export default function ContactPage() {
             Get In Touch
           </h1>
           <p className="text-gray-400 text-sm md:text-base max-w-xl leading-relaxed">
-            Whether you need a quote, want to book a fitting, or have a question about our services — we are here to help. Give us a call and speak directly to our team.
+            Whether you need a quote, want to book a fitting, or have a question about our services â€” we are here to help. Give us a call and speak directly to our team.
           </p>
         </div>
       </section>
@@ -229,7 +229,7 @@ export default function ContactPage() {
               Visit Us in Edinburgh
             </h2>
             <p className="text-gray-500 text-sm md:text-base max-w-lg mx-auto">
-              Our fully equipped depot in Baillieston, Edinburgh. Call ahead or just drop by.
+              Our fully equipped depot in Edinburgh, Edinburgh. Call ahead or just drop by.
             </p>
           </div>
 
@@ -294,7 +294,7 @@ export default function ContactPage() {
             Love Our Service? Let Others Know!
           </h2>
           <p className="text-gray-500 text-sm md:text-base max-w-lg mx-auto mb-3">
-            Your review helps fellow Glaswegians find a reliable mobile tyre fitter — and it means the world to our small team.
+            Your review helps fellow Glaswegians find a reliable mobile tyre fitter â€” and it means the world to our small team.
           </p>
 
           {/* Star display */}

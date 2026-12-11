@@ -2,21 +2,21 @@ import { Link } from "react-router-dom";
 
 const location = {
   id: "Edinburgh-station-road",
-  name: "Express Fit Mobile Tyres — Edinburgh",
-  address: "18 Station Rd, Baillieston",
+  name: "Express Fit Mobile Tyres â€” Edinburgh",
+  address: "Edinburgh & The Lothians",
   city: "Edinburgh",
-  postcode: "G69 7UF",
+  postcode: "",
   phone: "0131 381 2432",
   mapUrl: "https://maps.app.goo.gl/T3aXWs4xryTegE15A",
   mapEmbed:
     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2239.8770761008627!2d-4.1090357236173025!3d55.847447773119384!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x488841f91f1a10f9%3A0x5a8ab73cabc54922!2sSlick%20Mobile%20Tyres!5e0!3m2!1sen!2suk!4v1788333739415!5m2!1sen!2suk",
   image:
-    "https://readdy.ai/api/search-image?query=Commercial%20tyre%20fitting%20depot%20premises%20on%20Station%20Road%20Baillieston%20East%20Edinburgh%2C%20single%20storey%20garage%20workshop%20with%20signage%20and%20parked%20van%2C%20urban%20street%20scene%2C%20daytime%2C%20clean%20professional%20real%20estate%20photography%20style%2C%20warm%20natural%20lighting%2C%20muted%20earth%20tones%2C%20suburban%20Edinburgh%20neighbourhood&width=640&height=400&seq=locrupert&orientation=landscape&nocache=true",
+    "https://readdy.ai/api/search-image?query=Commercial%20tyre%20fitting%20depot%20premises%20on%20Station%20Road%20Edinburgh%20East%20Edinburgh%2C%20single%20storey%20garage%20workshop%20with%20signage%20and%20parked%20van%2C%20urban%20street%20scene%2C%20daytime%2C%20clean%20professional%20real%20estate%20photography%20style%2C%20warm%20natural%20lighting%2C%20muted%20earth%20tones%2C%20suburban%20Edinburgh%20neighbourhood&width=640&height=400&seq=locrupert&orientation=landscape&nocache=true",
   hours: [
     { day: "Open 24 Hours", time: "7 Days a Week" },
   ],
   description:
-    "Our Edinburgh depot on Station Road in Baillieston, just off the M8 motorway. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available with easy access from across the city centre.",
+    "Our Edinburgh depot on Station Road in Edinburgh, just off the M8 motorway. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available with easy access from across the city centre.",
 };
 
 const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk";
@@ -56,7 +56,7 @@ const schema = {
           closes: "23:59",
         },
       ],
-      priceRange: "££",
+      priceRange: "Â£Â£",
       areaServed: [
         { "@type": "City", name: "Edinburgh" },
         { "@type": "City", name: "Paisley" },
@@ -86,7 +86,7 @@ const schema = {
           "@type": "Review",
           "author": { "@type": "Person", "name": "Nicola Fraser" },
           "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-          "reviewBody": "Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on — nearly £60 cheaper than Kwik Fit.",
+          "reviewBody": "Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on â€” nearly Â£60 cheaper than Kwik Fit.",
           "datePublished": "2026-07-09"
         },
         {
@@ -148,8 +148,8 @@ export default function LocationsPage() {
             Our Edinburgh Depot
           </h1>
           <p className="text-gray-400 text-sm md:text-base max-w-xl leading-relaxed">
-            Our fully equipped tyre fitting centre in Baillieston, Edinburgh serving the city and surrounding areas.
-            Visit us in person or book mobile fitting — we come to you anywhere in Edinburgh.
+            Our fully equipped tyre fitting centre in Edinburgh, Edinburgh serving the city and surrounding areas.
+            Visit us in person or book mobile fitting â€” we come to you anywhere in Edinburgh.
           </p>
         </div>
       </section>
@@ -279,7 +279,7 @@ export default function LocationsPage() {
             </h2>
             <p className="text-gray-400 text-sm md:text-base max-w-xl mx-auto">
               Can&apos;t make it to the depot? Our mobile vans cover all of Edinburgh and
-              surrounding areas — home, office or roadside.
+              surrounding areas â€” home, office or roadside.
             </p>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">

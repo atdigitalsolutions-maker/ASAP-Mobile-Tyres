@@ -79,7 +79,7 @@ export default function AreasPage() {
             Areas We Cover
           </h1>
           <p className="text-gray-400 text-sm md:text-base max-w-xl leading-relaxed mb-8">
-            From our Edinburgh depot in Baillieston, our mobile fitting vans cover the entire Greater Edinburgh
+            From our Edinburgh depot in Edinburgh, our mobile fitting vans cover the entire Greater Edinburgh
             area and beyond. Every area gets dedicated local service.
           </p>
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 max-w-md">

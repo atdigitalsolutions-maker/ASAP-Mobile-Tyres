@@ -52,7 +52,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed max-w-xs mb-8">
-              Professional mobile tyre fitting across Edinburgh and surrounding areas. We come to you — home,
+              Professional mobile tyre fitting across Edinburgh and surrounding areas. We come to you â€” home,
               office or roadside. Fast, reliable and fully insured.
             </p>
 
@@ -70,7 +70,7 @@ export default function Footer() {
                 <div className="w-6 h-6 flex items-center justify-center">
                   <i className="ri-map-pin-2-line text-red-500"></i>
                 </div>
-                18 Station Rd, Baillieston, Edinburgh G69 7UF
+                24/7 Mobile Service – Edinburgh & The Lothians
               </div>
               <a
                 href="https://maps.app.goo.gl/T3aXWs4xryTegE15A"
