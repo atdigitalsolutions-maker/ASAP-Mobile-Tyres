@@ -52,37 +52,12 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed max-w-xs mb-8">
-              Professional mobile tyre fitting across Edinburgh and surrounding areas. We come to you â€” home,
+              Professional mobile tyre fitting across Edinburgh and surrounding areas. We come to you Ã¢â‚¬â€ home,
               office or roadside. Fast, reliable and fully insured.
             </p>
 
             <div className="flex flex-col gap-3">
-              <a
-                href="tel:0131 381 2432"
-                className="flex items-center gap-3 text-gray-400 text-sm hover:text-white transition-colors cursor-pointer"
-              >
-                <div className="w-6 h-6 flex items-center justify-center">
-                  <i className="ri-phone-line text-red-500"></i>
-                </div>
-                0131 381 2432
-              </a>
-              <div className="flex items-center gap-3 text-gray-400 text-sm">
-                <div className="w-6 h-6 flex items-center justify-center">
-                  <i className="ri-map-pin-2-line text-red-500"></i>
-                </div>
-                24/7 Mobile Service – Edinburgh & The Lothians
-              </div>
-              <a
-                href="https://maps.app.goo.gl/T3aXWs4xryTegE15A"
-                target="_blank"
-                rel="noopener noreferrer nofollow"
-                className="flex items-center gap-3 text-gray-400 text-sm hover:text-white transition-colors cursor-pointer"
-              >
-                <div className="w-6 h-6 flex items-center justify-center">
-                  <i className="ri-map-pin-line text-red-500"></i>
-                </div>
-                View on Google Maps
-              </a>
+              
             </div>
           </div>
 
