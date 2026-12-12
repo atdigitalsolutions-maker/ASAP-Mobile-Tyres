@@ -1,4 +1,4 @@
-﻿import { Link } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { locationMicrosites } from "../data/locations";
 
 export default function LocationDirectory() {
@@ -10,7 +10,7 @@ export default function LocationDirectory() {
           Areas We Cover Across Edinburgh & The Lothians
         </h2>
         <p className="text-gray-400 text-center mb-10 text-sm sm:text-base">
-          Click any town or district below for 24/7 local mobile tyre fitting & roadside call-out (0131 381 2432)
+          Click any town or district below for 24/7 local mobile tyre fitting & roadside call-out (0131 381 4940)
         </p>
         <div className="space-y-10">
           {regions.map((region) => (

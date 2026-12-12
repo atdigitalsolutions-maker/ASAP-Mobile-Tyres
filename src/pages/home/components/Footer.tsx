@@ -52,7 +52,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed max-w-xs mb-8">
-              Professional mobile tyre fitting across Edinburgh and surrounding areas. We come to you Ã¢â‚¬â€ home,
+              Professional mobile tyre fitting across Edinburgh and surrounding areas. We come to you ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â home,
               office or roadside. Fast, reliable and fully insured.
             </p>
 
@@ -89,7 +89,7 @@ export default function Footer() {
         <div className="flex flex-col items-center gap-4 pt-8">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 w-full">
             <p className="text-gray-500 text-xs">
-              &copy; {new Date().getFullYear()} Express Fit Mobile Tyres. All rights reserved.
+              &copy; {new Date().getFullYear()} ASAP Mobile Tyres. All rights reserved.
             </p>
             <div className="flex items-center gap-5">
               <a

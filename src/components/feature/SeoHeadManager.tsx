@@ -1,16 +1,16 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
-const SITE_URL = (import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk").replace(
+const SITE_URL = (import.meta.env.VITE_SITE_URL ?? "https://www.asapmobiletyres.co.uk").replace(
   /\/+$/,
   ""
 );
 
 const HOME = {
   title:
-    "Express Fit Mobile Tyres Edinburgh | Mobile Tyre Fitting & 24/7 Emergency Service",
+    "ASAP Mobile Tyres Edinburgh | Mobile Tyre Fitting & 24/7 Emergency Service",
   description:
-    "Express Fit Mobile Tyres provides professional mobile tyre fitting across Edinburgh, Paisley, East Kilbride, Cumbernauld and Central Scotland. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 0131 381 2432.",
+    "ASAP Mobile Tyres provides professional mobile tyre fitting across Edinburgh, Paisley, East Kilbride, Cumbernauld and Central Scotland. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 0131 381 4940.",
   keywords:
     "mobile tyre fitting Edinburgh, Edinburgh mobile tyres, tyre fitting at home Edinburgh, emergency tyre fitting Edinburgh, 24 hour tyre fitting Edinburgh, mobile tyre fitting Scotland, puncture repair Edinburgh, mobile tyre fitting Paisley, mobile tyre fitting East Kilbride",
 };
@@ -33,9 +33,9 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
 
   if (path === "/articles") {
     return {
-      title: "Mobile Tyre Fitting Articles & Guides | Express Fit Mobile Tyres",
+      title: "Mobile Tyre Fitting Articles & Guides | ASAP Mobile Tyres",
       description:
-        "Expert guides, tips, and local tyre fitting information from Express Fit Mobile Tyres. 60+ articles covering mobile tyre fitting across the UK.",
+        "Expert guides, tips, and local tyre fitting information from ASAP Mobile Tyres. 60+ articles covering mobile tyre fitting across the UK.",
       keywords:
         "mobile tyre fitting articles, tyre guides, tyre tips UK, tyre safety, mobile tyre fitting advice",
       canonical: `${SITE_URL}/articles`,
@@ -49,7 +49,7 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
     const article = articles.find((a) => a.slug === articleMatch[1]);
     if (article) {
       return {
-        title: `${article.title} | Express Fit Mobile Tyres`,
+        title: `${article.title} | ASAP Mobile Tyres`,
         description: article.metaDescription,
         keywords: article.keywords.join(", "),
         canonical: `${SITE_URL}/articles/${article.slug}`,
@@ -61,9 +61,9 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
 
   if (path === "/areas") {
     return {
-      title: "Mobile Tyre Fitting Coverage Areas | Express Fit Mobile Tyres",
+      title: "Mobile Tyre Fitting Coverage Areas | ASAP Mobile Tyres",
       description:
-        "Discover all areas covered by Express Fit Mobile Tyres across Edinburgh and Central Scotland. Mobile tyre fitting at your home, office or roadside across 12 locations.",
+        "Discover all areas covered by ASAP Mobile Tyres across Edinburgh and Central Scotland. Mobile tyre fitting at your home, office or roadside across 12 locations.",
       keywords:
         "mobile tyre fitting areas, Edinburgh tyre coverage, mobile tyre fitting Central Scotland, tyre fitting Paisley, tyre fitting East Kilbride",
       canonical: `${SITE_URL}/areas`,
@@ -89,11 +89,11 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
 
   if (path === "/locations") {
     return {
-      title: "Our Edinburgh Depot | Express Fit Mobile Tyres",
+      title: "Our Edinburgh Depot | ASAP Mobile Tyres",
       description:
-        "Visit Express Fit Mobile Tyres at our Edinburgh depot on 24/7 Mobile Service – Edinburgh & The Lothians. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
+        "Visit ASAP Mobile Tyres at our Edinburgh depot on 24/7 Mobile Service â€“ Edinburgh & The Lothians. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
       keywords:
-        "tyre fitting Edinburgh depot, tyre shop Edinburgh, Express Fit Mobile Tyres location, Edinburgh tyre centre",
+        "tyre fitting Edinburgh depot, tyre shop Edinburgh, ASAP Mobile Tyres location, Edinburgh tyre centre",
       canonical: `${SITE_URL}/locations`,
       ogType: "website",
     };
@@ -101,11 +101,11 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
 
   if (path === "/contact") {
     return {
-      title: "Contact Express Fit Mobile Tyres | Edinburgh Mobile Tyre Fitting",
+      title: "Contact ASAP Mobile Tyres | Edinburgh Mobile Tyre Fitting",
       description:
-        "Contact Express Fit Mobile Tyres for mobile tyre fitting in Edinburgh. Call 0131 381 2432 for quotes, bookings and 24/7 emergency service across Central Scotland.",
+        "Contact ASAP Mobile Tyres for mobile tyre fitting in Edinburgh. Call 0131 381 4940 for quotes, bookings and 24/7 emergency service across Central Scotland.",
       keywords:
-        "contact Express Fit Mobile Tyres, mobile tyre fitting Edinburgh contact, tyre fitting quote Edinburgh",
+        "contact ASAP Mobile Tyres, mobile tyre fitting Edinburgh contact, tyre fitting quote Edinburgh",
       canonical: `${SITE_URL}/contact`,
       ogType: "website",
     };

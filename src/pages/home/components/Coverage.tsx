@@ -51,11 +51,11 @@ export default function Coverage() {
               and surrounding towns. Call us to confirm availability and get an instant quote.
             </p>
             <a
-              href="tel:0131 381 2432"
+              href="tel:0131 381 4940"
               className="inline-flex items-center gap-3 bg-red-600 hover:bg-red-700 transition-colors text-white font-semibold px-8 py-4 rounded-full cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>
-              Call 0131 381 2432
+              Call 0131 381 4940
             </a>
           </div>
 

@@ -20,8 +20,8 @@ export default function BookingForm() {
             {/* Contact details */}
             <div className="flex flex-col gap-5">
               {[
-                { icon: "ri-phone-line", label: "Phone", value: "0131 381 2432" },
-                { icon: "ri-map-pin-2-line", label: "Depot", value: "24/7 Mobile Service – Edinburgh & The Lothians" },
+                { icon: "ri-phone-line", label: "Phone", value: "0131 381 4940" },
+                { icon: "ri-map-pin-2-line", label: "Depot", value: "24/7 Mobile Service â€“ Edinburgh & The Lothians" },
                 { icon: "ri-time-line", label: "Hours", value: "Open 24 / 7" },
               ].map((item) => (
                 <div key={item.label} className="flex items-center gap-4">
@@ -44,15 +44,15 @@ export default function BookingForm() {
             </div>
             <h3 className="text-xl font-bold text-gray-900 mb-2">Call to Book</h3>
             <p className="text-gray-500 text-sm mb-8 max-w-xs mx-auto">
-              Speak to a real person. No forms, no waiting â€” just fast, friendly service.
+              Speak to a real person. No forms, no waiting Ã¢â‚¬â€ just fast, friendly service.
             </p>
 
             <a
-              href="tel:0131 381 2432"
+              href="tel:0131 381 4940"
               className="inline-flex items-center justify-center gap-2 bg-red-600 hover:bg-red-700 transition-colors text-white font-semibold text-sm px-8 py-4 rounded-full cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>
-              0131 381 2432
+              0131 381 4940
             </a>
 
             <p className="text-xs text-gray-400 mt-6">

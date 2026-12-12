@@ -1,16 +1,16 @@
-const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk";
+const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.asapmobiletyres.co.uk";
 
 const articlesListSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "CollectionPage",
-      "name": "Mobile Tyre Fitting Articles &amp; Guides | Express Fit Mobile Tyres",
-      "description": "Expert guides, tips, and local tyre fitting information from Express Fit Mobile Tyres. 60+ articles covering mobile tyre fitting across the UK.",
+      "name": "Mobile Tyre Fitting Articles &amp; Guides | ASAP Mobile Tyres",
+      "description": "Expert guides, tips, and local tyre fitting information from ASAP Mobile Tyres. 60+ articles covering mobile tyre fitting across the UK.",
       "url": `${SITE_URL}/articles`,
       "publisher": {
         "@type": "Organization",
-        "name": "Express Fit Mobile Tyres",
+        "name": "ASAP Mobile Tyres",
         "url": SITE_URL
       }
     },

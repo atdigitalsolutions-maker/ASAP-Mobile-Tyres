@@ -33,7 +33,7 @@ export default function ArticlePage() {
         <img
           src={article.image}
           alt={article.title}
-          title={`${article.title} | Express Fit Mobile Tyres`}
+          title={`${article.title} | ASAP Mobile Tyres`}
           className="w-full h-full object-cover object-top"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
@@ -111,14 +111,14 @@ export default function ArticlePage() {
           {/* CTA */}
           <div className="mt-10 p-6 bg-red-600 rounded-xl text-center">
             <h3 className="text-lg font-black text-white mb-2">Need Mobile Tyre Fitting?</h3>
-            <p className="text-red-100 text-sm mb-4">We come to your home, office or roadside — anywhere in Edinburgh and Central Scotland.</p>
+            <p className="text-red-100 text-sm mb-4">We come to your home, office or roadside â€” anywhere in Edinburgh and Central Scotland.</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a
-                href="tel:0131 381 2432"
+                href="tel:0131 381 4940"
                 className="bg-white text-red-600 font-bold text-sm px-5 py-2.5 rounded-full hover:bg-red-50 transition-colors whitespace-nowrap cursor-pointer flex items-center justify-center gap-2"
               >
                 <i className="ri-phone-line"></i>
-                0131 381 2432
+                0131 381 4940
               </a>
             </div>
           </div>

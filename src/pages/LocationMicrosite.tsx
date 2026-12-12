@@ -1,4 +1,4 @@
-﻿import { useEffect } from "react";
+import { useEffect } from "react";
 import { useParams, Link } from "react-router-dom";
 import { locationMicrosites } from "../data/locations";
 
@@ -14,9 +14,9 @@ export default function LocationMicrosite() {
     .slice(0, 12);
 
   useEffect(() => {
-    document.title = `24/7 Mobile Tyre Fitting ${location.name} (${location.postcodes}) | Express Fit Mobile Tyres`;
+    document.title = `24/7 Mobile Tyre Fitting ${location.name} (${location.postcodes}) | ASAP Mobile Tyres`;
     const metaDesc = document.querySelector('meta[name="description"]');
-    const descText = `Fast 24/7 mobile tyre fitting & emergency puncture repairs in ${location.name} (${location.postcodes}) and along ${location.keyRoads}. Call Express Fit Mobile Tyres on 0131 381 2432.`;
+    const descText = `Fast 24/7 mobile tyre fitting & emergency puncture repairs in ${location.name} (${location.postcodes}) and along ${location.keyRoads}. Call ASAP Mobile Tyres on 0131 381 4940.`;
     if (metaDesc) {
       metaDesc.setAttribute("content", descText);
     }
@@ -27,13 +27,13 @@ export default function LocationMicrosite() {
       <header className="sticky top-0 z-50 bg-gray-900/95 border-b border-gray-800 px-4 py-3">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <Link to="/" className="font-extrabold text-xl tracking-tight">
-            Express Fit <span className="text-red-500">Mobile Tyres</span>
+            ASAP <span className="text-red-500">Mobile Tyres</span>
           </Link>
           <a
-            href="tel:01313812432"
+            href="tel:01313814940"
             className="bg-red-600 hover:bg-red-500 text-white font-bold px-4 py-2 rounded-lg text-sm sm:text-base"
           >
-            Call 24/7: 0131 381 2432
+            Call 24/7: 0131 381 4940
           </a>
         </div>
       </header>
@@ -54,10 +54,10 @@ export default function LocationMicrosite() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a
-            href="tel:01313812432"
+            href="tel:01313814940"
             className="bg-red-600 hover:bg-red-500 text-white font-bold px-8 py-4 rounded-lg text-lg"
           >
-            Call Now: 0131 381 2432
+            Call Now: 0131 381 4940
           </a>
           <Link
             to="/#quote"
@@ -116,8 +116,8 @@ export default function LocationMicrosite() {
 
       <footer className="border-t border-gray-800 py-8 text-center text-gray-500 text-sm px-4">
         <p>
-          Â© {new Date().getFullYear()} Express Fit Mobile Tyres â€¢{" "}
-          expressfitmobiletyres.co.uk â€¢ 24/7 Dispatch: 0131 381 2432
+          Â© {new Date().getFullYear()} ASAP Mobile Tyres â€¢{" "}
+          asapmobiletyres.co.uk â€¢ 24/7 Dispatch: 0131 381 4940
         </p>
       </footer>
     </div>

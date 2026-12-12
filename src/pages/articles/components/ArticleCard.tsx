@@ -21,7 +21,7 @@ export default function ArticleCard({ article }: ArticleCardProps) {
           <img
             src={article.image}
             alt={article.title}
-            title={`${article.title} - Express Fit Mobile Tyres`}
+            title={`${article.title} - ASAP Mobile Tyres`}
             className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
           />
         </div>

@@ -2,7 +2,7 @@ import { useState, useMemo } from "react";
 import { Link } from "react-router-dom";
 import { areas } from "@/mocks/areas";
 
-const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk";
+const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.asapmobiletyres.co.uk";
 
 export default function AreasPage() {
   const [query, setQuery] = useState("");
@@ -27,13 +27,13 @@ export default function AreasPage() {
           "@graph": [
             {
               "@type": "CollectionPage",
-              "name": "Mobile Tyre Fitting Coverage Areas | Express Fit Mobile Tyres",
-              "description": "Discover all areas covered by Express Fit Mobile Tyres across Edinburgh and Central Scotland. Mobile tyre fitting at your home, office or roadside across 12 locations.",
-              "url": `${import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk"}/areas`,
+              "name": "Mobile Tyre Fitting Coverage Areas | ASAP Mobile Tyres",
+              "description": "Discover all areas covered by ASAP Mobile Tyres across Edinburgh and Central Scotland. Mobile tyre fitting at your home, office or roadside across 12 locations.",
+              "url": `${import.meta.env.VITE_SITE_URL ?? "https://www.asapmobiletyres.co.uk"}/areas`,
               "publisher": {
                 "@type": "Organization",
-                "name": "Express Fit Mobile Tyres",
-                "url": import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk"
+                "name": "ASAP Mobile Tyres",
+                "url": import.meta.env.VITE_SITE_URL ?? "https://www.asapmobiletyres.co.uk"
               }
             },
             {
@@ -43,13 +43,13 @@ export default function AreasPage() {
                   "@type": "ListItem",
                   "position": 1,
                   "name": "Home",
-                  "item": `${import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk"}/`
+                  "item": `${import.meta.env.VITE_SITE_URL ?? "https://www.asapmobiletyres.co.uk"}/`
                 },
                 {
                   "@type": "ListItem",
                   "position": 2,
                   "name": "Coverage Areas",
-                  "item": `${import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk"}/areas`
+                  "item": `${import.meta.env.VITE_SITE_URL ?? "https://www.asapmobiletyres.co.uk"}/areas`
                 }
               ]
             }
@@ -176,11 +176,11 @@ export default function AreasPage() {
             chances are we can reach you. Give us a call to confirm.
           </p>
           <a
-            href="tel:0131 381 2432"
+            href="tel:0131 381 4940"
             className="inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white text-sm font-semibold px-7 py-3.5 rounded-full transition-colors cursor-pointer whitespace-nowrap"
           >
             <i className="ri-phone-line"></i>
-            Call 0131 381 2432
+            Call 0131 381 4940
           </a>
         </div>
       </section>

@@ -2,11 +2,11 @@ import { Link } from "react-router-dom";
 
 const location = {
   id: "Edinburgh-station-road",
-  name: "Express Fit Mobile Tyres â€” Edinburgh",
+  name: "ASAP Mobile Tyres Ã¢â‚¬â€ Edinburgh",
   address: "Edinburgh & The Lothians",
   city: "Edinburgh",
   postcode: "",
-  phone: "0131 381 2432",
+  phone: "0131 381 4940",
   mapUrl: "https://maps.app.goo.gl/T3aXWs4xryTegE15A",
   mapEmbed:
     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2239.8770761008627!2d-4.1090357236173025!3d55.847447773119384!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x488841f91f1a10f9%3A0x5a8ab73cabc54922!2sSlick%20Mobile%20Tyres!5e0!3m2!1sen!2suk!4v1788333739415!5m2!1sen!2suk",
@@ -19,7 +19,7 @@ const location = {
     "Our Edinburgh depot on Station Road in Edinburgh, just off the M8 motorway. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available with easy access from across the city centre.",
 };
 
-const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk";
+const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.asapmobiletyres.co.uk";
 
 const schema = {
   "@context": "https://schema.org",
@@ -56,7 +56,7 @@ const schema = {
           closes: "23:59",
         },
       ],
-      priceRange: "Â£Â£",
+      priceRange: "Ã‚Â£Ã‚Â£",
       areaServed: [
         { "@type": "City", name: "Edinburgh" },
         { "@type": "City", name: "Paisley" },
@@ -86,7 +86,7 @@ const schema = {
           "@type": "Review",
           "author": { "@type": "Person", "name": "Nicola Fraser" },
           "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-          "reviewBody": "Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on â€” nearly Â£60 cheaper than Kwik Fit.",
+          "reviewBody": "Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on Ã¢â‚¬â€ nearly Ã‚Â£60 cheaper than Kwik Fit.",
           "datePublished": "2026-07-09"
         },
         {
@@ -149,7 +149,7 @@ export default function LocationsPage() {
           </h1>
           <p className="text-gray-400 text-sm md:text-base max-w-xl leading-relaxed">
             Our fully equipped tyre fitting centre in Edinburgh, Edinburgh serving the city and surrounding areas.
-            Visit us in person or book mobile fitting â€” we come to you anywhere in Edinburgh.
+            Visit us in person or book mobile fitting Ã¢â‚¬â€ we come to you anywhere in Edinburgh.
           </p>
         </div>
       </section>
@@ -279,7 +279,7 @@ export default function LocationsPage() {
             </h2>
             <p className="text-gray-400 text-sm md:text-base max-w-xl mx-auto">
               Can&apos;t make it to the depot? Our mobile vans cover all of Edinburgh and
-              surrounding areas â€” home, office or roadside.
+              surrounding areas Ã¢â‚¬â€ home, office or roadside.
             </p>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
@@ -308,7 +308,7 @@ export default function LocationsPage() {
           </div>
           <div className="text-center mt-10">
             <a
-              href="tel:0131 381 2432"
+              href="tel:0131 381 4940"
               className="inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white text-sm font-semibold px-7 py-3 rounded-full transition-colors cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>
