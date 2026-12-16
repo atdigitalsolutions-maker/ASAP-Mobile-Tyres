@@ -1,4 +1,4 @@
-﻿import { useState } from "react";
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { locationMicrosites } from "../../data/locations";
 
@@ -30,7 +30,7 @@ export default function AreasPage() {
         <div className="max-w-6xl mx-auto">
           <h1 className="text-3xl sm:text-5xl font-extrabold mb-3">Areas We Cover</h1>
           <p className="text-gray-300 max-w-2xl mb-8">
-            Our 24/7 mobile fitting vans cover Edinburgh, West Lothian, Midlothian, and East Lothian. Every area gets dedicated local roadside, home, and workplace service.
+            24/7 emergency roadside breakdown, blowout replacement, and urgent out-of-hours tyre call-out across 100 Edinburgh & Lothians locations.
           </p>
           <input
             type="text"
