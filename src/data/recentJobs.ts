@@ -1,0 +1,8 @@
+export const recentJobsList = [
+  { area: "A720 City Bypass", locationDetail: "EH11 Gogarburn", tyresFitted: "1x Goodyear EfficientGrip (205/55 R16)", vehicle: "Vauxhall Astra", responseTime: "32 mins", notes: "Rapid evening roadside blowout replacement just off Gogar roundabout." },
+  { area: "M8 Junction 3", locationDetail: "EH54 Livingston", tyresFitted: "1x Michelin Primacy 4+ (215/55 R17)", vehicle: "Ford Mondeo", responseTime: "35 mins", notes: "Emergency puncture replacement for commuter stranded off the M8 corridor." },
+  { area: "Edinburgh Airport", locationDetail: "EH12 Ingliston", tyresFitted: "1x Continental PremiumContact 6 (225/45 R17)", vehicle: "Volkswagen Passat", responseTime: "30 mins", notes: "Urgent replacement in airport pick-up zone so driver could make late-night return trip." },
+  { area: "Leith", locationDetail: "EH6 Ocean Terminal", tyresFitted: "1x Emergency Locking Bolt Extraction + Tyre", vehicle: "Nissan Juke", responseTime: "38 mins", notes: "Removed snapped locking wheel nut key and fitted new tyre on-site." },
+  { area: "Musselburgh", locationDetail: "EH21 A1 Old Craighall", tyresFitted: "1x Kumho Ecsta PS71 (225/40 R18)", vehicle: "Seat Leon FR", responseTime: "34 mins", notes: "Fast roadside call-out off the A1 junction with digital wheel balancing." },
+  { area: "Linlithgow", locationDetail: "EH49 M9 Junction 3", tyresFitted: "1x Firestone Roadhawk (195/65 R15)", vehicle: "Toyota Yaris", responseTime: "40 mins", notes: "Out-of-hours Sunday evening emergency tyre replacement." }
+];
