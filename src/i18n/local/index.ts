@@ -12,8 +12,7 @@ Object.keys(modules).forEach((path) => {
       messages[lang] = { translation: {} };
     }
     
-    // 合并翻译内容
-    if (module.default) {
+    // - if (module.default) {
       messages[lang].translation = {
         ...messages[lang].translation,
         ...module.default

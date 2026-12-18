@@ -1,6 +1,6 @@
 const stats = [
   { value: "15k+", label: "Tyres Fitted", icon: "ri-trophy-line" },
-  { value: "4.9★", label: "Customer Rating", icon: "ri-star-smile-line" },
+  { value: "4.9 - ", label: "Customer Rating", icon: "ri-star-smile-line" },
   { value: "2hr", label: "Avg. Response Time", icon: "ri-timer-flash-line" },
   { value: "10yr", label: "Years Experience", icon: "ri-award-line" },
 ];

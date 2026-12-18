@@ -1,7 +1,7 @@
 const pricing = [
   {
     title: "Standard",
-    price: "£49",
+    price: " - 49",
     per: "per tyre",
     desc: "Great for everyday cars and straightforward replacements.",
     features: [
@@ -15,7 +15,7 @@ const pricing = [
   },
   {
     title: "Performance",
-    price: "£69",
+    price: " - 69",
     per: "per tyre",
     desc: "For performance vehicles, wider tyres and specialist brands.",
     features: [

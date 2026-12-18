@@ -28,7 +28,7 @@ export default function Hero() {
           </h1>
 
           <p className="text-white/75 text-lg md:text-xl font-light mb-10 leading-relaxed max-w-lg">
-            Professional mobile tyre fitting across Edinburgh and Central Scotland â€” wherever you are. No waiting, no
+            Professional mobile tyre fitting across Edinburgh and Central Scotland - wherever you are. No waiting, no
             garage visit needed. We come to your home, office or roadside.
           </p>
 
@@ -64,7 +64,7 @@ export default function Hero() {
             {[
               { icon: "ri-shield-check-line", text: "Fully Insured" },
               { icon: "ri-time-line", text: "Same-Day Available" },
-              { icon: "ri-star-fill", text: "4.9â˜… Rated" },
+              { icon: "ri-star-fill", text: "4.9 - Rated" },
             ].map((badge) => (
               <div key={badge.text} className="flex items-center gap-2 text-white/70 text-sm">
                 <i className={`${badge.icon} text-red-400`}></i>
