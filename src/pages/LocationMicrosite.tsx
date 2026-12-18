@@ -99,7 +99,7 @@ export default function LocationMicrosite() {
               Guides
             </Link>
             <a
-              href="tel:01313814940"
+              href="tel:0131 381 4940"
               className="bg-red-600 hover:bg-red-500 text-white font-bold px-4 py-2 rounded-xl text-sm sm:text-base"
             >
               Call 24/7: 0131 381 4940
@@ -120,7 +120,7 @@ export default function LocationMicrosite() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a
-            href="tel:01313814940"
+            href="tel:0131 381 4940"
             className="bg-red-600 hover:bg-red-500 text-white font-bold px-8 py-4 rounded-xl text-lg"
           >
             Call Now: 0131 381 4940

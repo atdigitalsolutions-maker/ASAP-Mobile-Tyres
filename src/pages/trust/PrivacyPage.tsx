@@ -12,7 +12,7 @@ export default function PrivacyPage() {
       <header className="sticky top-0 z-50 bg-gray-950 text-white px-4 py-4 border-b border-gray-800">
         <div className="max-w-4xl mx-auto flex items-center justify-between">
           <Link to="/" className="font-extrabold text-xl">ASAP <span className="text-red-500">Mobile Tyres</span></Link>
-          <a href="tel:01313814940" className="bg-red-600 hover:bg-red-500 text-white font-bold px-4 py-2 rounded-xl text-sm">Call 24/7: 0131 381 4940</a>
+          <a href="tel:0131 381 4940" className="bg-red-600 hover:bg-red-500 text-white font-bold px-4 py-2 rounded-xl text-sm">Call 24/7: 0131 381 4940</a>
         </div>
       </header>
       <main className="max-w-4xl mx-auto px-4 py-12">
@@ -29,7 +29,7 @@ export default function PrivacyPage() {
           </p>
           <h2 className="text-xl font-bold">3. Data Retention &amp; Your Rights</h2>
           <p className="text-gray-700 text-sm leading-relaxed">
-            We retain booking and invoice records only as long as necessary for accounting, warranty, and legal compliance. You may request access to, correction of, or deletion of your contact records at any time by emailing info@asapmobiletyres.co.uk.
+            We retain booking and invoice records only as long as necessary for accounting, warranty, and legal compliance. You may request access to, correction of, or deletion of your contact records at any time by emailing admin@asapmobiletyres.co.uk.
           </p>
         </div>
       </main>
