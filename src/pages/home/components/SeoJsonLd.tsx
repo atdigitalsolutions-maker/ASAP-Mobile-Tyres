@@ -9,7 +9,7 @@ const schemas = [
     "description": "Professional mobile tyre fitting across Edinburgh and Central Scotland. We come to your home, office or roadside. Same-day and 24/7 emergency service available, all major tyre brands stocked.",
     "url": SITE_URL,
     "telephone": "0131 381 4940",
-    "priceRange": "Ã‚Â£Ã‚Â£",
+    "priceRange": " - ",
     "currenciesAccepted": "GBP",
     "paymentAccepted": "Cash, Credit Card, Debit Card",
     "hasMap": "https://www.google.com/maps/place/?q=place_id:0x488841f91f1a10f9:0x5a8ab73cabc54922",
@@ -60,7 +60,7 @@ const schemas = [
           "itemOffered": {
             "@type": "Service",
             "name": "Home Mobile Tyre Fitting",
-            "description": "Tyre fitting at your home in Edinburgh Ã¢â‚¬â€ no need to visit a garage."
+            "description": "Tyre fitting at your home in Edinburgh  -  no need to visit a garage."
           }
         },
         {
@@ -130,7 +130,7 @@ const schemas = [
         "@type": "Review",
         "author": { "@type": "Person", "name": "Margaret Docherty" },
         "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-        "reviewBody": "Noticed a slow puncture on my way to work. Rang them at lunchtime, they met me at my office car park in Finnieston at 4pm. So convenient Ã¢â‚¬â€ didn't have to take time off or sit in a waiting room.",
+        "reviewBody": "Noticed a slow puncture on my way to work. Rang them at lunchtime, they met me at my office car park in Finnieston at 4pm. So convenient  -  didn't have to take time off or sit in a waiting room.",
         "datePublished": "2026-06-14"
       },
       {
@@ -171,7 +171,7 @@ const schemas = [
         "name": "What areas of Edinburgh do you cover for mobile tyre fitting?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We cover all of Edinburgh Ã¢â‚¬â€ City Centre, West End, East End, South Side and North Edinburgh Ã¢â‚¬â€ plus Paisley, East Kilbride, Cumbernauld, Hamilton, Motherwell, Coatbridge, Airdrie and across Central Scotland."
+          "text": "We cover all of Edinburgh  -  City Centre, West End, East End, South Side and North Edinburgh  -  plus Paisley, East Kilbride, Cumbernauld, Hamilton, Motherwell, Coatbridge, Airdrie and across Central Scotland."
         }
       },
       {
@@ -195,7 +195,7 @@ const schemas = [
         "name": "Do you offer emergency roadside tyre fitting in Edinburgh?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, we provide 24/7 emergency mobile tyre fitting across Edinburgh and Central Scotland. If you have a blowout or puncture, call 0131 381 4940 and we will come to you Ã¢â‚¬â€ day or night."
+          "text": "Yes, we provide 24/7 emergency mobile tyre fitting across Edinburgh and Central Scotland. If you have a blowout or puncture, call 0131 381 4940 and we will come to you  -  day or night."
         }
       }
     ]

@@ -44,7 +44,7 @@ export default function BookingForm() {
             </div>
             <h3 className="text-xl font-bold text-gray-900 mb-2">Call to Book</h3>
             <p className="text-gray-500 text-sm mb-8 max-w-xs mx-auto">
-              Speak to a real person. No forms, no waiting Ã¢â‚¬â€ just fast, friendly service.
+              Speak to a real person. No forms, no waiting  -  just fast, friendly service.
             </p>
 
             <a
